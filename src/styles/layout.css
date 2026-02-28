@@ -1,0 +1,31 @@
+.bg {
+  min-height: 100vh;
+  background: url("https://tse1.mm.bing.net/th/id/OIP.nXsC828hGvCb2Z5zNH0KLwHaEK?pid=Api") center/cover;
+}
+
+.header {
+  background: rgba(233,30,99,0.9);
+  padding: 15px;
+  text-align: center;
+}
+
+.nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  background: rgba(255,255,255,0.9);
+  margin: 30px auto;
+  padding: 30px;
+  width: 70%;
+  border-radius: 10px;
+}
+
+.footer {
+  background: pink;
+  text-align: center;
+  padding: 10px;
+}
